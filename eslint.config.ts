@@ -7,7 +7,8 @@ export default defineConfig([
   globalIgnores([
     ".wrangler/**",
     "node_modules/**",
-    "dist/**"
+    "dist/**",
+    "src/@types/wrangler.d.ts"
   ]),
   {
     files: ["**/*.{js,ts}"],

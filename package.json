@@ -23,8 +23,6 @@
     "minimatch": {
       "brace-expansion": "^5.0.12"
     },
-    "typescript-eslint": {},
-    "eslint": {},
     "miniflare": {
       "ws": "^8.23.4"
     }
